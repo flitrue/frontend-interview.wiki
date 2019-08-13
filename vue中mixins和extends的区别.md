@@ -1,0 +1,4 @@
+- extend用于创建vue实例
+- mixins可以混入多个mixin，extends只能继承一个
+- mixins类似于面向切面的编程（AOP），extends类似于面向对象的编程
+- 优先级Vue.extend > extends > mixins
