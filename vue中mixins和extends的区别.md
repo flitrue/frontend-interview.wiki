@@ -2,4 +2,4 @@
 - mixins可以混入多个mixin，extends只能继承一个
 - mixins类似于面向切面的编程（AOP），extends类似于面向对象的编程
 - mixins可以理解为多继承，extends可以理解为单继承
-- 优先级Vue.extend > extends > mixins > 父组件
+- 优先级Vue.extend > extends > mixins > 组件自身
