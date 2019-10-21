@@ -1,12 +1,17 @@
-首先实现浅拷贝
+
+
+## 浅拷贝
 ```js
-function deepCopy(obj){
+function shallowCopy(obj){
   let copyObj = {}
   for(let key in obj) {
     copyObj[key] = obj[key]
   }
   return copyObj
 }
+```
+```js
+Object.assign();
 ```
 
 方法一：
