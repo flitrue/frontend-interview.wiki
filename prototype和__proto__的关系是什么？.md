@@ -15,3 +15,5 @@ func.prototype.__proto__ === Object.prototype // true
 ```
 
 Object.prototype.__proto__指向null
+
+typeof null == Object
