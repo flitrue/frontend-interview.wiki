@@ -29,7 +29,6 @@ function find(obj, str) {
   let arr = str.split('.');
   let newObj = obj
   for(let i = 0; i < arr.length; i++) {
-    console.log(newObj[arr[i]])
     let value = newObj[arr[i]];
     if (value) {
       newObj = value;
